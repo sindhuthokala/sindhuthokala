@@ -79,7 +79,7 @@ deliver real value to users and stakeholders.
 ---
 
 ## 📬 Let’s Connect
-📧 **Email:** sindhuthokala194@gmail.com  
+📧 **Email:** sindhuthokala94@gmail.com  
 💼 **LinkedIn:**  https://www.linkedin.com/in/sindhu-thokala-4878b4a7/
 📂 **GitHub:** You’re already here!  
 
